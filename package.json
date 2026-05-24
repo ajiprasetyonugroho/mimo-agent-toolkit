@@ -1,0 +1,49 @@
+{
+  "name": "mimo-agent-toolkit",
+  "version": "1.0.0",
+  "description": "A comprehensive toolkit for building AI-powered agents using Xiaomi MiMo models",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "example": "ts-node examples/basic-usage.ts"
+  },
+  "keywords": [
+    "mimo",
+    "xiaomi",
+    "ai",
+    "agent",
+    "llm",
+    "chatgpt",
+    "openai-compatible",
+    "reasoning",
+    "multi-agent"
+  ],
+  "author": "ajisadega",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ajisadega/mimo-agent-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ajisadega/mimo-agent-toolkit/issues"
+  },
+  "homepage": "https://github.com/ajisadega/mimo-agent-toolkit#readme",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "ts-node": "^10.9.0",
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
